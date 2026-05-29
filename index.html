@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Arfan ⚽</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#0f172a);
+    color:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    padding:30px;
+    max-width:700px;
+}
+
+h1{
+    font-size:3rem;
+    color:#22c55e;
+    margin-bottom:15px;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{ text-shadow:0 0 10px #22c55e; }
+    to{ text-shadow:0 0 30px #22c55e; }
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    margin-top:20px;
+    box-shadow:0 0 25px rgba(255,255,255,0.1);
+}
+
+p{
+    font-size:1.2rem;
+    line-height:1.8;
+    margin:12px 0;
+}
+
+.btn{
+    margin-top:25px;
+    padding:12px 28px;
+    border:none;
+    border-radius:30px;
+    background:#22c55e;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+#message2{
+    display:none;
+}
+
+.ball{
+    position:absolute;
+    font-size:2rem;
+    animation:float 8s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-120px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="ball" style="left:10%;">⚽</div>
+<div class="ball" style="left:30%; animation-delay:2s;">⚽</div>
+<div class="ball" style="left:50%; animation-delay:4s;">⚽</div>
+<div class="ball" style="left:70%; animation-delay:1s;">⚽</div>
+<div class="ball" style="left:90%; animation-delay:3s;">⚽</div>
+
+<div class="container">
+
+<h1>🎉 Happy Birthday Arfan 🎉</h1>
+
+<div class="card" id="message1">
+    <p>⚽ Today we celebrate the birthday of the strongest defender in our school team.</p>
+    
+    <p>🛡️ A defender who never gives up, never backs down, and always protects the team like a wall.</p>
+    
+    <p>🔥 Your dedication, hard work, and passion for football inspire everyone around you.</p>
+
+    <button class="btn" onclick="nextPage()">Next ➜</button>
+</div>
+
+<div class="card" id="message2">
+    <p>🏆 Dear Arfan,</p>
+
+    <p>May this year bring you success on the field, happiness in life, and countless victories ahead.</p>
+
+    <p>⚽ Keep tackling challenges the way you tackle opponents — fearlessly and confidently.</p>
+
+    <p>💚 You're not just a great football player, you're an amazing friend and brother.</p>
+
+    <h2 style="margin-top:20px;color:#22c55e;">
+        Happy Birthday Champion! 🎂⚽🏆
+    </h2>
+</div>
+
+</div>
+
+<script>
+function nextPage(){
+    document.getElementById("message1").style.display="none";
+    document.getElementById("message2").style.display="block";
+}
+</script>
+
+</body>
+</html>
